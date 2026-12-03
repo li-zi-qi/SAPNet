@@ -1,7 +1,3 @@
-The source code will be made available as soon as the paper is published.
-
----
-
 ## Experimental Environment
 
 * **CPU**: Intel Core i9-14900HX @ 4.16 GHz
@@ -29,5 +25,3 @@ The source code will be made available as soon as the paper is published.
 * Learning rate = 1e-4
 * Batch size = 64
 * Patch size = 7 × 7
-
----
